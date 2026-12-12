@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="referrer" content="no-referrer">
+  <title>Choose your Amazon store | Between Two Homelands</title>
+  <link rel="stylesheet" href="/styles.css?v=5de93e7f32">
+  <style>
+    .stores { max-width: 47rem; padding: clamp(2rem,6vw,4rem) 1rem; margin-inline: auto; }
+    .stores h1 { font-size: clamp(2.8rem,6vw,5rem); color: var(--wine); margin-bottom: .2em; }
+    .stores table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; font-size: clamp(.86rem,2.4vw,1rem); }
+    .stores th, .stores td { text-align: left; padding: .55em .25em; border-bottom: 1px solid var(--rule); }
+    .stores thead { color: var(--wine); }
+    .stores td a { display: inline-block; padding-block: .25em; }
+  </style>
+  <script src="/amazon-store.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header spread">
+    <a class="brand" href="/" aria-label="Yog Bard, home"><span class="monogram" aria-hidden="true"><span>Y</span><i>B</i></span></a>
+    <nav aria-label="Main">
+      <a href="/#story">The novel</a>
+      <a href="/reading-guides/">Reading journal</a>
+      <a href="/about-yog-bard.html">Biography</a>
+    </nav>
+  </header>
+  <main id="main" class="stores">
+    <h1>Choose your Amazon store</h1>
+    <p><cite>Between Two Homelands</cite> by Yog Bard</p>
+    <p id="routing-status" role="status" hidden></p>
+    <p id="manual-option" hidden><a href="/buy.html">Choose a store myself</a></p>
+    <table aria-label="Amazon stores for each edition of Between Two Homelands">
+      <thead><tr><th scope="col">Country</th><th scope="col">Paperback</th><th scope="col">Kindle eBook</th></tr></thead>
+      <tbody>
+          <tr data-countries="US">
+            <th scope="row">United States</th>
+            <td><a data-edition="paperback" href="https://www.amazon.com/dp/B0HT49DX45">amazon.com</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com/dp/B0GX2QZ7R1">amazon.com</a></td>
+          </tr>
+          <tr data-countries="IN">
+            <th scope="row">India</th>
+            <td><a data-edition="paperback" href="https://www.amazon.in/dp/B0HTBTPKF7">amazon.in</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.in/dp/B0GX2QZ7R1">amazon.in</a></td>
+          </tr>
+          <tr data-countries="GB GG IM JE GI">
+            <th scope="row">United Kingdom</th>
+            <td><a data-edition="paperback" href="https://www.amazon.co.uk/dp/B0HT49DX45">amazon.co.uk</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.co.uk/dp/B0GX2QZ7R1">amazon.co.uk</a></td>
+          </tr>
+          <tr data-countries="AU NZ">
+            <th scope="row">Australia</th>
+            <td><a data-edition="paperback" href="https://www.amazon.com.au/dp/B0HT49DX45">amazon.com.au</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com.au/dp/B0GX2QZ7R1">amazon.com.au</a></td>
+          </tr>
+          <tr data-countries="BE">
+            <th scope="row">Belgium</th>
+            <td><a data-edition="paperback" href="https://www.amazon.com.be/dp/B0HT49DX45">amazon.com.be</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.fr/dp/B0GX2QZ7R1">amazon.fr</a></td>
+          </tr>
+          <tr data-countries="BR">
+            <th scope="row">Brazil</th>
+            <td><a data-edition="paperback" href="https://www.amazon.com/dp/B0HT49DX45">amazon.com</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com.br/dp/B0GX2QZ7R1">amazon.com.br</a></td>
+          </tr>
+          <tr data-countries="CA">
+            <th scope="row">Canada</th>
+            <td><a data-edition="paperback" href="https://www.amazon.ca/dp/B0HT49DX45">amazon.ca</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.ca/dp/B0GX2QZ7R1">amazon.ca</a></td>
+          </tr>
+          <tr data-countries="FR MC">
+            <th scope="row">France</th>
+            <td><a data-edition="paperback" href="https://www.amazon.fr/dp/B0HT49DX45">amazon.fr</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.fr/dp/B0GX2QZ7R1">amazon.fr</a></td>
+          </tr>
+          <tr data-countries="DE AT LI CH LU">
+            <th scope="row">Germany</th>
+            <td><a data-edition="paperback" href="https://www.amazon.de/dp/B0HT49DX45">amazon.de</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.de/dp/B0GX2QZ7R1">amazon.de</a></td>
+          </tr>
+          <tr data-countries="IE">
+            <th scope="row">Ireland</th>
+            <td><a data-edition="paperback" href="https://www.amazon.ie/dp/B0HT49DX45">amazon.ie</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.co.uk/dp/B0GX2QZ7R1">amazon.co.uk</a></td>
+          </tr>
+          <tr data-countries="IT SM VA">
+            <th scope="row">Italy</th>
+            <td><a data-edition="paperback" href="https://www.amazon.it/dp/B0HT49DX45">amazon.it</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.it/dp/B0GX2QZ7R1">amazon.it</a></td>
+          </tr>
+          <tr data-countries="JP">
+            <th scope="row">Japan</th>
+            <td><a data-edition="paperback" href="https://www.amazon.co.jp/dp/B0HT49DX45">amazon.co.jp</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.co.jp/dp/B0GX2QZ7R1">amazon.co.jp</a></td>
+          </tr>
+          <tr data-countries="MX">
+            <th scope="row">Mexico</th>
+            <td><a data-edition="paperback" href="https://www.amazon.com.mx/dp/B0HT49DX45">amazon.com.mx</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com.mx/dp/B0GX2QZ7R1">amazon.com.mx</a></td>
+          </tr>
+          <tr data-countries="NL">
+            <th scope="row">Netherlands</th>
+            <td><a data-edition="paperback" href="https://www.amazon.nl/dp/B0HT49DX45">amazon.nl</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.nl/dp/B0GX2QZ7R1">amazon.nl</a></td>
+          </tr>
+          <tr data-countries="PL">
+            <th scope="row">Poland</th>
+            <td><a data-edition="paperback" href="https://www.amazon.pl/dp/B0HT49DX45">amazon.pl</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com/dp/B0GX2QZ7R1">amazon.com</a></td>
+          </tr>
+          <tr data-countries="SG">
+            <th scope="row">Singapore</th>
+            <td><a data-edition="paperback" href="https://www.amazon.sg/dp/B0HT49DX45">amazon.sg</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com/dp/B0GX2QZ7R1">amazon.com</a></td>
+          </tr>
+          <tr data-countries="ES AD">
+            <th scope="row">Spain</th>
+            <td><a data-edition="paperback" href="https://www.amazon.es/dp/B0HT49DX45">amazon.es</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.es/dp/B0GX2QZ7R1">amazon.es</a></td>
+          </tr>
+          <tr data-countries="SE">
+            <th scope="row">Sweden</th>
+            <td><a data-edition="paperback" href="https://www.amazon.se/dp/B0HT49DX45">amazon.se</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com/dp/B0GX2QZ7R1">amazon.com</a></td>
+          </tr>
+          <tr data-countries="AE">
+            <th scope="row">United Arab Emirates</th>
+            <td><a data-edition="paperback" href="https://www.amazon.ae/dp/B0HT49DX45">amazon.ae</a></td>
+            <td><a data-edition="kindle" href="https://www.amazon.com/dp/B0GX2QZ7R1">amazon.com</a></td>
+          </tr>
+      </tbody>
+    </table>
+    <p><a href="/">Back to the book</a></p>
+  </main>
+</body>
+</html>
