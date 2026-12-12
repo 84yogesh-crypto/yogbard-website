@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Between Two Homelands | A novel by YOG BARD</title>
-  <meta name="description" content="Read the opening of Between Two Homelands by YOG BARD, a novel about an Iranian architect and an Israeli engineer in Dammam.">
+  <meta name="description" content="Explore Between Two Homelands by Yog Bard through paintings and excerpts. Read the opening or find the novel in paperback and Kindle editions.">
   <link rel="canonical" href="https://yogbard.com/">
-  <link rel="stylesheet" href="/styles.css">
-  <meta property="og:type" content="book">
-  <meta property="og:title" content="Between Two Homelands by YOG BARD">
+  <link rel="preload" href="/assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=5de93e7f32">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Between Two Homelands | A novel by YOG BARD">
   <meta property="og:description" content="An Iranian woman. An Israeli man. Love, War, and the Cost of a Lie.">
   <meta property="og:image" content="https://yogbard.com/cover.jpg">
   <meta property="og:url" content="https://yogbard.com/">
@@ -31,45 +32,67 @@
   }
   </script>
 </head>
-<body id="top">
+<body id="top" class="studio-home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="/">YOG BARD</a>
+  <header class="site-header spread">
+    <a class="brand" href="/" aria-label="Yog Bard, home"><span class="monogram" aria-hidden="true"><span>Y</span><i>B</i></span></a>
     <nav aria-label="Main">
-      <a href="#story">The novel</a>
-      <a href="#excerpt">Excerpt</a>
-      <a href="/reading-guides/">Reading Journal</a>
-      <a href="/about-yog-bard.html">Author</a>
+      <a href="/#story">The novel</a>
+      <a href="/reading-guides/">Reading journal</a>
+      <a href="/about-yog-bard.html">Biography</a>
     </nav>
   </header>
   <main id="main">
-    <section class="hero" aria-labelledby="book-title">
-      <div class="hero-content">
-        <p class="byline">A novel by YOG BARD</p>
-        <h1 id="book-title">Between Two<br>Homelands</h1>
-        <p>An Iranian woman. An Israeli man.<br>Love, War, and the Cost of a Lie.</p>
-        <a class="button" href="#excerpt">Read the opening</a>
-        <div class="purchase-links" role="group" aria-label="Buy on Amazon India">
-          <span>Buy on Amazon India</span>
-          <a href="https://www.amazon.in/dp/B0HTBTPKF7">Paperback</a>
-          <a href="https://www.amazon.in/dp/B0GX2QZ7R1">Kindle eBook</a>
+    <div class="studio">
+      <section class="book-hero" aria-labelledby="book-title">
+        <div class="cover-display"><img class="hero-cover" src="/cover.jpg" width="720" height="1080" fetchpriority="high" alt="Cover of Between Two Homelands by Yog Bard"></div>
+        <div class="book-heading">
+          <h1 id="book-title">Between Two <em>Homelands</em></h1>
+          <p class="byline">A novel by <a href="/about-yog-bard.html">Yog Bard</a></p>
+        </div>
+        <p class="cover-lines">An Iranian woman. An Israeli man.<br><i>Love, War, and the Cost of a Lie.</i></p>
+        <nav class="edition-links" aria-label="Buy the book on Amazon India or read the opening">
+          <a href="https://www.amazon.in/dp/B0HTBTPKF7" aria-label="Buy the paperback on Amazon India">Buy paperback</a>
+          <a href="https://www.amazon.in/dp/B0GX2QZ7R1" aria-label="Buy the Kindle eBook on Amazon India">Buy Kindle eBook</a>
+          <a class="opening-link" href="#excerpt">Read the opening</a>
+        </nav>
+      </section>
+      <div class="artwork" id="artwork">
+        <p id="art-instruction">Choose a painting to read the scene.</p>
+        <ul class="print-wall" id="painting-list" aria-labelledby="art-instruction">
+          <li><a class="art-print print-two-signatures" href="/scenes/two-signatures.html">
+            <img class="art-two-signatures" src="/assets/two-signatures.webp" width="1000" height="1000" alt="Leila and Noam at a drafting table in Dammam">
+            <span class="print-caption">Two signatures<span class="open-print" aria-hidden="true">+</span></span>
+          </a></li>
+          <li><a class="art-print print-pencil-bridge" href="/scenes/pencil-bridge.html">
+            <img class="art-pencil-bridge" src="/assets/pencil-bridge.webp" width="1200" height="546" alt="Children and adults gathered around a bridge made of pencils">
+            <span class="print-caption">The pencil bridge<span class="open-print" aria-hidden="true">+</span></span>
+          </a></li>
+          <li><a class="art-print print-by-the-water" href="/scenes/by-the-water.html">
+            <img class="art-by-the-water" src="/assets/by-the-water.webp" width="1000" height="1000" alt="Leila and Noam seated together on a beach at sunset">
+            <span class="print-caption">By the water<span class="open-print" aria-hidden="true">+</span></span>
+          </a></li>
+        </ul>
+        <div class="print-controls" hidden>
+          <button type="button" aria-label="Previous painting" aria-controls="painting-list" disabled>Previous</button>
+          <output aria-live="polite">1 of 3</output>
+          <button type="button" aria-label="Next painting" aria-controls="painting-list">Next</button>
         </div>
       </div>
-    </section>
-    <section class="story" id="story" aria-labelledby="story-heading">
-      <img src="/cover.jpg" width="720" height="1080" alt="The painted cover of Between Two Homelands by YOG BARD">
-      <div>
-        <h2 id="story-heading">What survives a war may not survive a lie.</h2>
-        <p>In Dammam, Saudi Arabia, Leila Farhadi and Noam Ben-Ami are assigned to the same medical centre. She is an Iranian architect. He is an Israeli civil engineer. Their first drawing carries both their signatures. That same morning, Leila writes to their supervisor asking for a different engineer. She copies Noam into the message.</p>
-        <p>When war breaks out, their disputes follow them into darkened corridors and crowded waiting rooms. The people arriving need safe routes, water, a bed. Working side by side, Leila and Noam begin to make room for a desire neither knows how to take home.</p>
-        <p>One evening by the water, Leila plays an old message just to hear her sister’s voice again. Noam holds her while she listens. He wonders whether she would still want his arms around her if she knew what he had done.</p>
+    </div>
+    <section class="synopsis" id="story" aria-labelledby="story-heading">
+      <div class="measure">
+          <h2 id="story-heading">What survives a war may not survive a lie.</h2>
+          <p>In Dammam, Saudi Arabia, Leila Farhadi and Noam Ben-Ami are assigned to the same medical centre. She is an Iranian architect. He is an Israeli civil engineer. Their first drawing carries both their signatures. That same morning, Leila writes to their supervisor asking for a different engineer. She copies Noam into the message.</p>
+          <p>When war breaks out, their disputes follow them into darkened corridors and crowded waiting rooms. The people arriving need safe routes, water, a bed. Working side by side, Leila and Noam begin to make room for a desire neither knows how to take home.</p>
+          <p>One evening by the water, Leila plays an old message just to hear her sister’s voice again. Noam holds her while she listens. He wonders whether she would still want his arms around her if she knew what he had done.</p>
       </div>
     </section>
-    <section class="excerpt" id="excerpt" aria-labelledby="excerpt-heading">
+    <section class="excerpt spread" id="excerpt" aria-labelledby="excerpt-heading">
       <div class="measure">
         <h2 id="excerpt-heading">From the prologue</h2>
-        <p><i>Leila — Shiraz, Iran, January</i></p>
-        <p>Mina was lying on the shirts Leila had ironed.</p>
+        <p class="scene-place"><i>Leila — Shiraz, Iran, January</i></p>
+        <p class="opening-line">Mina was lying on the shirts Leila had ironed.</p>
         <p>The suitcase stood open on the floor. On the bed, her sister had crossed her ankles and laid a course leaflet over her face. Leila pulled at the sleeve beneath her knee.</p>
         <details>
           <summary>Continue the excerpt</summary>
@@ -87,9 +110,9 @@
         </details>
       </div>
     </section>
-    <section class="journal-section" aria-labelledby="journal-heading">
+    <section class="journal-section spread" aria-labelledby="journal-heading">
       <div class="journal-inner">
-        <h2 id="journal-heading">Reading Journal</h2>
+        <h2 id="journal-heading">Reading journal</h2>
         <ul class="journal-grid">
           <li><h3><a href="/the-first-day-at-work.html">The drawing they both sign</a></h3><p>Leila and Noam agree on a drawing the morning she asks for another engineer.</p></li>
           <li><h3><a href="/sisters-in-wartime.html">Before Leila leaves Shiraz</a></h3><p>What packing a suitcase tells us about Leila and her sister, Mina.</p></li>
@@ -98,14 +121,8 @@
         <a href="/reading-guides/">Explore the Reading Journal</a>
       </div>
     </section>
-    <section class="author-section" id="author" aria-labelledby="author-heading">
-      <div class="measure">
-        <h2 id="author-heading">About YOG BARD</h2>
-        <p>Yog Bard works as a Creative Head at an agency, where ideas, design, and storytelling are part of his everyday life. Away from work, he finds himself drawn to a different kind of creativity — writing poetry and stories.</p>
-        <a href="/about-yog-bard.html">Read about the author</a>
-      </div>
-    </section>
   </main>
-  <footer class="site-footer"><span>© 2026 YOG BARD</span><a href="#top">Back to top</a></footer>
+  <footer class="site-footer spread"><a href="/" class="footer-brand" aria-label="Yog Bard, home"><span class="monogram" aria-hidden="true"><span>Y</span><i>B</i></span><span>Yog Bard</span></a><span>© 2026 YOG BARD</span></footer>
+  <script src="/studio.js" defer></script>
 </body>
 </html>
