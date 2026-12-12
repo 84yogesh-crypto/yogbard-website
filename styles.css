@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  --paper: #fcf7ee;
+  --ink: #222b2d;
+  --night: #102329;
+  --deep: #19343a;
+  --ivory: #fff4dd;
+  --gold: #f2d89d;
+  --rule: #c4b39b;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.65 Georgia, serif; }
+a { color: inherit; text-underline-offset: .19em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #ce843e; outline-offset: 4px; }
+.skip-link { position: absolute; z-index: 2; transform: translateY(-150%); padding: .5em 1em; background: var(--paper); color: var(--ink); }
+.skip-link:focus { transform: translateY(.5em); }
+.site-header, .site-footer {
+  background: var(--night);
+  color: var(--ivory);
+  padding: 1rem 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  font: .9375rem/1.5 Arial, sans-serif;
+}
+.brand { letter-spacing: .17em; font-weight: bold; text-decoration: none; white-space: nowrap; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: .45rem 1.4rem; }
+nav a { text-decoration: none; }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-offset: .3em; }
+.site-footer { font-size: .875rem; }
+
+.hero { position: relative; isolation: isolate; min-height: 78vh; background: var(--night); color: var(--ivory); display: grid; align-items: center; }
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg,#0e222af7 8%,#10262ee8 37%,#10252b12 78%), url(painting.jpg) center 58% / cover;
+}
+.hero-content { padding: 4rem 8%; width: min(78%, 60rem); }
+.hero p { font-size: 1.35rem; }
+.hero .byline, .eyebrow { font: .9375rem/1.5 Arial, sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+.hero .byline { margin: 0; }
+h1, h2 { font-weight: 400; letter-spacing: -.04em; line-height: 1.08; }
+h1 { font-size: clamp(3rem, 8vw, 8rem); margin: .25em 0; }
+h2 { font-size: clamp(2rem, 5vw, 4.25rem); margin: 0 0 .45em; }
+h3 { font-size: 1.6rem; font-weight: 400; line-height: 1.24; margin: 0 0 .4em; }
+.button { display: inline-block; padding: .75rem 1.5rem; background: var(--gold); color: var(--night); font: 600 1rem/1.5 Arial, sans-serif; text-decoration: none; }
+.button:hover { text-decoration: underline; }
+
+.story { display: grid; grid-template-columns: minmax(130px, 270px) 1fr; gap: 9%; align-items: center; max-width: 69rem; margin: auto; padding: 5rem 6%; }
+.story img { width: 100%; height: auto; box-shadow: 8px 15px 26px #14272d33; }
+.excerpt { background: var(--deep); color: var(--ivory); padding: 4rem 7%; }
+.measure { max-width: 44rem; margin-inline: auto; }
+.excerpt p { margin: .65em 0; }
+details { margin-top: 1.5rem; }
+summary { cursor: pointer; text-decoration: underline; text-underline-offset: .25em; }
+.author-section { padding: 4.5rem 7%; }
+.journal-section { padding: 4rem 7%; border-top: 1px solid var(--rule); }
+.journal-inner { max-width: 65rem; margin-inline: auto; }
+.journal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.6rem; margin: 1.7rem 0; padding: 0; list-style: none; }
+.journal-grid li { border-top: 1px solid var(--rule); padding-top: 1rem; }
+.journal-grid p { margin: 0; }
+.journal-grid a { text-underline-offset: .12em; }
+.journal-grid h2 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.025em; }
+
+.page-intro { background: var(--deep); color: var(--ivory); padding: 3.75rem 7% 3rem; }
+.page-intro .journal-inner, .page-intro .measure { padding: 0; }
+.page-intro h1 { font-size: clamp(2.8rem, 6.5vw, 5.6rem); margin: .25em 0; }
+.page-intro p { max-width: 38rem; }
+.post-body { padding: 2.5rem 7% 4.5rem; }
+.post-body p:first-child { margin-top: 0; }
+.post-body nav { border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; padding-top: 1rem; margin-top: 2rem; }
+.post-body nav a { text-decoration: underline; }
+
+@media (max-width: 650px) {
+  .site-header, .site-footer { padding-inline: 6%; }
+  .site-header nav { gap: .35rem 1rem; }
+  .hero { min-height: 35rem; align-items: end; }
+  .hero::before { background: linear-gradient(0deg,#10232b 0%,#10232bed 43%,#10232b22 80%), url(painting.jpg) center 48% / cover; }
+  .hero-content { width: 100%; padding: 2.5rem 7%; }
+  .story { grid-template-columns: 1fr; gap: 1.4rem; padding: 3rem 7%; }
+  .story img { width: min(12rem, 70%); }
+  .author-section, .journal-section, .excerpt { padding-block: 3rem; }
+}
