@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yogbard.com/</loc></url>
-  <url><loc>https://yogbard.com/reading-guides/</loc></url>
-  <url><loc>https://yogbard.com/the-first-day-at-work.html</loc></url>
-  <url><loc>https://yogbard.com/sisters-in-wartime.html</loc></url>
-  <url><loc>https://yogbard.com/time-and-distance.html</loc></url>
-  <url><loc>https://yogbard.com/about-yog-bard.html</loc></url>
-  <url><loc>https://yogbard.com/scenes/two-signatures.html</loc></url>
-  <url><loc>https://yogbard.com/scenes/pencil-bridge.html</loc></url>
-  <url><loc>https://yogbard.com/scenes/by-the-water.html</loc></url>
+  <url><loc>https://yogbard.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/reading-guides/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/the-first-day-at-work.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/sisters-in-wartime.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/time-and-distance.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/about-yog-bard.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/scenes/two-signatures.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/scenes/pencil-bridge.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/scenes/by-the-water.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://yogbard.com/reading-guides/between-two-homelands.html</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>
